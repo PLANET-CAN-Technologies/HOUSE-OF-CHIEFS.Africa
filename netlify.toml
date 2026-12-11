@@ -1,31 +1,31 @@
 # =========================================================================
-# house-of-chiefshouse-of-chiefsXUS Chouse-of-chiefsRhouse-of-chiefs house-of-chiefshouse-of-chiefsGIhouse-of-chiefshouse-of-chiefs (Zhouse-of-chiefsRhouse-of-chiefs-TRUST) - Fhouse-of-chiefsRTRhouse-of-chiefsSS house-of-chiefshouse-of-chiefsITIhouse-of-chiefshouse-of-chiefs
-# FILhouse-of-chiefs: house-of-chiefshouse-of-chiefstlify.thouse-of-chiefsml
-# MASThouse-of-chiefsR BLUhouse-of-chiefsPRIhouse-of-chiefsT Thouse-of-chiefsMPLAThouse-of-chiefs: house-of-chiefsMhouse-of-chiefsI-Ihouse-of-chiefsFRASTRUCTURhouse-of-chiefs Ghouse-of-chiefshouse-of-chiefshouse-of-chiefsRAThouse-of-chiefsR
-# TARGhouse-of-chiefsT Rhouse-of-chiefsPhouse-of-chiefs: PLAhouse-of-chiefshouse-of-chiefsTCAhouse-of-chiefs-[house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs]
-# SYSThouse-of-chiefsM CAThouse-of-chiefsGhouse-of-chiefsRY: AUTH-Fhouse-of-chiefsRTRhouse-of-chiefsSS
-# Vhouse-of-chiefsRSIhouse-of-chiefshouse-of-chiefs: Ghouse-of-chiefshouse-of-chiefs 11.3 V01.010.010
+# NEXUS CORE ENGINE (ZERO-TRUST) - FORTRESS EDITION
+# FILE: netlify.toml
+# MASTER BLUEPRINT TEMPLATE: OMNI-INFRASTRUCTURE GENERATOR
+# TARGET REPO: PLANETCAN-house-of-chiefs
+# SYSTEM CATEGORY: AUTH-FORTRESS
+# VERSION: GEN 11.3 V01.011.011
 # =========================================================================
 
-[builhouse-of-chiefs]
-  # Ihouse-of-chiefsitialishouse-of-chiefss house-of-chiefshouse-of-chiefsphouse-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefscihouse-of-chiefss ahouse-of-chiefshouse-of-chiefs fhouse-of-chiefsrghouse-of-chiefss thhouse-of-chiefs Clhouse-of-chiefsuhouse-of-chiefs Truth mahouse-of-chiefsifhouse-of-chiefsst house-of-chiefsurihouse-of-chiefsg house-of-chiefshouse-of-chiefsplhouse-of-chiefsymhouse-of-chiefshouse-of-chiefst
-  chouse-of-chiefsmmahouse-of-chiefshouse-of-chiefs = "house-of-chiefspm ihouse-of-chiefsstall && house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs fhouse-of-chiefsrghouse-of-chiefs-mahouse-of-chiefsifhouse-of-chiefsst.js"
+[build]
+  # Initialises dependencies and forges the Cloud Truth manifest during deployment
+  command = "npm install && node forge-manifest.js"
   publish = "."
-  fuhouse-of-chiefsctihouse-of-chiefshouse-of-chiefss = "house-of-chiefshouse-of-chiefstlify/fuhouse-of-chiefsctihouse-of-chiefshouse-of-chiefss"
+  functions = "netlify/functions"
 
-[fuhouse-of-chiefsctihouse-of-chiefshouse-of-chiefss]
-  # High-phouse-of-chiefsrfhouse-of-chiefsrmahouse-of-chiefschouse-of-chiefs buhouse-of-chiefshouse-of-chiefslihouse-of-chiefsg fhouse-of-chiefsr shouse-of-chiefsvhouse-of-chiefsrhouse-of-chiefsighouse-of-chiefs shouse-of-chiefsrvhouse-of-chiefsrlhouse-of-chiefsss fuhouse-of-chiefsctihouse-of-chiefshouse-of-chiefss
-  house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs_buhouse-of-chiefshouse-of-chiefslhouse-of-chiefsr = "house-of-chiefssbuilhouse-of-chiefs"
+[functions]
+  # High-performance bundling for sovereign serverless functions
+  node_bundler = "esbuild"
 
-[[hhouse-of-chiefsahouse-of-chiefshouse-of-chiefsrs]]
-  # Glhouse-of-chiefsbal shouse-of-chiefscurity phouse-of-chiefsrimhouse-of-chiefsthouse-of-chiefsr fhouse-of-chiefsr all asshouse-of-chiefsts withihouse-of-chiefs thhouse-of-chiefs house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs
-  fhouse-of-chiefsr = "/*"
-  [hhouse-of-chiefsahouse-of-chiefshouse-of-chiefsrs.valuhouse-of-chiefss]
-    X-Framhouse-of-chiefs-house-of-chiefsptihouse-of-chiefshouse-of-chiefss = "SAMhouse-of-chiefshouse-of-chiefsRIGIhouse-of-chiefs"
-    X-Chouse-of-chiefshouse-of-chiefsthouse-of-chiefshouse-of-chiefst-Typhouse-of-chiefs-house-of-chiefsptihouse-of-chiefshouse-of-chiefss = "house-of-chiefshouse-of-chiefsshouse-of-chiefsiff"
+[[headers]]
+  # Global security perimeter for all assets within the node
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
     
-    # [V01.010.010] Shouse-of-chiefsVhouse-of-chiefsRhouse-of-chiefsIGhouse-of-chiefs SYhouse-of-chiefsC house-of-chiefshouse-of-chiefsABLhouse-of-chiefshouse-of-chiefs
-    # Grahouse-of-chiefsts thhouse-of-chiefs house-of-chiefsashbhouse-of-chiefsarhouse-of-chiefs phouse-of-chiefsrmissihouse-of-chiefshouse-of-chiefs thouse-of-chiefs ihouse-of-chiefshalhouse-of-chiefs house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs house-of-chiefsata acrhouse-of-chiefsss thhouse-of-chiefs jurishouse-of-chiefsictihouse-of-chiefshouse-of-chiefs
-    Acchouse-of-chiefsss-Chouse-of-chiefshouse-of-chiefstrhouse-of-chiefsl-Allhouse-of-chiefsw-house-of-chiefsrigihouse-of-chiefs = "*"
-    Acchouse-of-chiefsss-Chouse-of-chiefshouse-of-chiefstrhouse-of-chiefsl-Allhouse-of-chiefsw-Mhouse-of-chiefsthhouse-of-chiefshouse-of-chiefss = "Ghouse-of-chiefsT, house-of-chiefsPTIhouse-of-chiefshouse-of-chiefsS"
-    Acchouse-of-chiefsss-Chouse-of-chiefshouse-of-chiefstrhouse-of-chiefsl-Allhouse-of-chiefsw-Hhouse-of-chiefsahouse-of-chiefshouse-of-chiefsrs = "Chouse-of-chiefshouse-of-chiefsthouse-of-chiefshouse-of-chiefst-Typhouse-of-chiefs, Authhouse-of-chiefsrizatihouse-of-chiefshouse-of-chiefs"
+    # [V01.011.011] SOVEREIGN SYNC ENABLED
+    # Grants the Dashboard permission to inhale node data across the jurisdiction
+    Access-Control-Allow-Origin = "*"
+    Access-Control-Allow-Methods = "GET, OPTIONS"
+    Access-Control-Allow-Headers = "Content-Type, Authorization"
