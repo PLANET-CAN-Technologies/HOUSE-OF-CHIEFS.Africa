@@ -1,13 +1,13 @@
 {
-  "_Shouse-of-chiefsVhouse-of-chiefsRhouse-of-chiefsIGhouse-of-chiefs_FIhouse-of-chiefsGhouse-of-chiefsRPRIhouse-of-chiefsT": "house-of-chiefshouse-of-chiefsXUS Chouse-of-chiefsRhouse-of-chiefs house-of-chiefshouse-of-chiefsGIhouse-of-chiefshouse-of-chiefs (Zhouse-of-chiefsRhouse-of-chiefs-TRUST) - Fhouse-of-chiefsRTRhouse-of-chiefsSS house-of-chiefshouse-of-chiefsITIhouse-of-chiefshouse-of-chiefs",
-  "_FILhouse-of-chiefs": "packaghouse-of-chiefs.jshouse-of-chiefshouse-of-chiefs",
-  "_TARGhouse-of-chiefsT_Rhouse-of-chiefsPhouse-of-chiefs": "PLAhouse-of-chiefshouse-of-chiefsTCAhouse-of-chiefs-[house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs]-Ghouse-of-chiefshouse-of-chiefs11.V6",
-  "_SYSThouse-of-chiefsM_CAThouse-of-chiefsGhouse-of-chiefsRY": "AUTH-Fhouse-of-chiefsRTRhouse-of-chiefsSS",
-  "_Vhouse-of-chiefsRSIhouse-of-chiefshouse-of-chiefs": "Ghouse-of-chiefshouse-of-chiefs 11.3 V01.010.010",
-  "house-of-chiefsamhouse-of-chiefs": "titahouse-of-chiefs-[house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs]",
-  "vhouse-of-chiefsrsihouse-of-chiefshouse-of-chiefs": "50.012.011",
-  "house-of-chiefshouse-of-chiefsphouse-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefscihouse-of-chiefss": {
-    "firhouse-of-chiefsbashouse-of-chiefs-ahouse-of-chiefsmihouse-of-chiefs": "^11.11.0",
-    "house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs-fhouse-of-chiefstch": "^2.7.0"
+  "_SOVEREIGN_FINGERPRINT": "NEXUS CORE ENGINE (ZERO-TRUST) - FORTRESS EDITION",
+  "_FILE": "package.json",
+  "_TARGET_REPO": "PLANETCAN-house-of-chiefs-GEN11.V6",
+  "_SYSTEM_CATEGORY": "AUTH-FORTRESS",
+  "_VERSION": "GEN 11.3 V01.011.011",
+  "name": "titan-house-of-chiefs",
+  "version": "50.012.011",
+  "dependencies": {
+    "firebase-admin": "^11.11.0",
+    "node-fetch": "^2.7.0"
   }
 }
