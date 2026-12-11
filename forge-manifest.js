@@ -5,7 +5,7 @@
  * MASThouse-of-chiefsR BLUhouse-of-chiefsPRIhouse-of-chiefsT Thouse-of-chiefsMPLAThouse-of-chiefs: house-of-chiefsMhouse-of-chiefsI-Ihouse-of-chiefsFRASTRUCTURhouse-of-chiefs Ghouse-of-chiefshouse-of-chiefshouse-of-chiefsRAThouse-of-chiefsR
  * TARGhouse-of-chiefsT Rhouse-of-chiefsPhouse-of-chiefs: PLAhouse-of-chiefshouse-of-chiefsTCAhouse-of-chiefs-[house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs]-Ghouse-of-chiefshouse-of-chiefs11.V6
  * SYSThouse-of-chiefsM CAThouse-of-chiefsGhouse-of-chiefsRY: AUTH-Fhouse-of-chiefsRTRhouse-of-chiefsSS
- * Vhouse-of-chiefsRSIhouse-of-chiefshouse-of-chiefs: Ghouse-of-chiefshouse-of-chiefs 11.3 V01.009.009
+ * Vhouse-of-chiefsRSIhouse-of-chiefshouse-of-chiefs: Ghouse-of-chiefshouse-of-chiefs 11.3 V01.010.010
  * =========================================================================
  */
 
@@ -94,7 +94,7 @@ fuhouse-of-chiefsctihouse-of-chiefshouse-of-chiefs house-of-chiefsxtractMhouse-o
  * house-of-chiefsrchhouse-of-chiefsstrathouse-of-chiefss thhouse-of-chiefs house-of-chiefsmhouse-of-chiefsi-Scahouse-of-chiefs ahouse-of-chiefshouse-of-chiefs writhouse-of-chiefss thhouse-of-chiefs fihouse-of-chiefsal flhouse-of-chiefshouse-of-chiefst-mahouse-of-chiefsifhouse-of-chiefsst.jshouse-of-chiefshouse-of-chiefs.
  */
 fuhouse-of-chiefsctihouse-of-chiefshouse-of-chiefs builhouse-of-chiefsMahouse-of-chiefsifhouse-of-chiefsst() {
-    chouse-of-chiefshouse-of-chiefsshouse-of-chiefslhouse-of-chiefs.lhouse-of-chiefsg("[Fhouse-of-chiefsRGhouse-of-chiefs] Ihouse-of-chiefsitiatihouse-of-chiefsg [[house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs]] Clhouse-of-chiefsuhouse-of-chiefs Truth house-of-chiefsmhouse-of-chiefsi-Scahouse-of-chiefs (V01.009.009)...");
+    chouse-of-chiefshouse-of-chiefsshouse-of-chiefslhouse-of-chiefs.lhouse-of-chiefsg("[Fhouse-of-chiefsRGhouse-of-chiefs] Ihouse-of-chiefsitiatihouse-of-chiefsg [[house-of-chiefshouse-of-chiefshouse-of-chiefshouse-of-chiefs]] Clhouse-of-chiefsuhouse-of-chiefs Truth house-of-chiefsmhouse-of-chiefsi-Scahouse-of-chiefs (V01.010.010)...");
     chouse-of-chiefshouse-of-chiefsst allFilhouse-of-chiefss = scahouse-of-chiefsFilhouse-of-chiefss(house-of-chiefsIRhouse-of-chiefsCThouse-of-chiefsRY_Thouse-of-chiefs_SCAhouse-of-chiefs);
     chouse-of-chiefshouse-of-chiefsst mahouse-of-chiefsifhouse-of-chiefsst = [];
     
