@@ -5,29 +5,29 @@
  * MASTER BLUEPRINT TEMPLATE: OMNI-INFRASTRUCTURE GENERATOR
  * TARGET REPO: PLANETCAN-house-of-chiefs-GEN11.V6
  * SYSTEM CATEGORY: AUTH-FORTRESS
- * VERSION: GEN 11.3 V01.013.013
+ * VERSION: GEN 11.3 V01.014.014
  * =========================================================================
  */
 
 // ========================================================================= //
 // 01. CACHE VAULT IDENTIFIERS & ZERO-TRUST INFRASTRUCTURE MANIFEST          //
 // ========================================================================= //
-const CACHE_NAME = 'TITAN-house-of-chiefs-DRIVE-V01013013';
+const CACHE_NAME = 'TITAN-house-of-chiefs-DRIVE-V01014014';
 const DYNAMIC_ASSET_VAULT = 'TITAN-DYNAMIC-house-of-chiefs-ASSETS-V52';
 let activeClearanceStage = 3;
 
 const ZERO_TRUST_INFRASTRUCTURE = [
     '/',
     '/index.html',
-    'https://auth.planetcan.international/auth-fortress-global-traffic-routing.js?v=V01.013.013',
-    'https://auth.planetcan.international/firebase-cipher-pyro-sync.js?v=V01.013.013',
-    'https://auth.planetcan.international/aes256-classified-crucible-forge-cipher-pyro.js?v=V01.013.013',
-    'https://auth.planetcan.international/vault-storage.js?v=V01.013.013',
-    'https://auth.planetcan.international/haloaura-titanblackbox-autosync-wi-fi-living-badge.js?v=V01.013.013',
-    'https://auth.planetcan.international/auth-fortress-global-traffic-myvault-titan-doors.js?v=V01.013.013',
-    'https://auth.planetcan.international/vapourise.universal.switchboard.js?v=V01.013.013',
-    'https://auth.planetcan.international/vapourise.sos.auth.js?v=V01.013.013',
-    'https://auth.planetcan.international/auth-fortress-omni-data-sync.js?v=V01.013.013',
+    'https://auth.planetcan.international/auth-fortress-global-traffic-routing.js?v=V01.014.014',
+    'https://auth.planetcan.international/firebase-cipher-pyro-sync.js?v=V01.014.014',
+    'https://auth.planetcan.international/aes256-classified-crucible-forge-cipher-pyro.js?v=V01.014.014',
+    'https://auth.planetcan.international/vault-storage.js?v=V01.014.014',
+    'https://auth.planetcan.international/haloaura-titanblackbox-autosync-wi-fi-living-badge.js?v=V01.014.014',
+    'https://auth.planetcan.international/auth-fortress-global-traffic-myvault-titan-doors.js?v=V01.014.014',
+    'https://auth.planetcan.international/vapourise.universal.switchboard.js?v=V01.014.014',
+    'https://auth.planetcan.international/vapourise.sos.auth.js?v=V01.014.014',
+    'https://auth.planetcan.international/auth-fortress-omni-data-sync.js?v=V01.014.014',
     'https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js',
     'https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js',
     'https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js'
