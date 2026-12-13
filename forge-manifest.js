@@ -5,7 +5,7 @@
  * MASTER BLUEPRINT TEMPLATE: OMNI-INFRASTRUCTURE GENERATOR
  * TARGET REPO: PLANETCAN-house-of-chiefs-GEN11.V6
  * SYSTEM CATEGORY: AUTH-FORTRESS
- * VERSION: GEN 11.3 V01.015.015
+ * VERSION: GEN 11.3 V01.016.016
  * =========================================================================
  */
 
@@ -13,7 +13,7 @@ const fs = require('fs');
 const path = require('path');
 const DIRECTORY_TO_SCAN = './';
 const MANIFEST_FILE = 'fleet-manifest.json';
-const IGNORE_DIRS = ['node_modules', '.git'];
+const IGNORE_DIRS = ['node_modules', '.git', '.github', 'netlify', '.netlify'];
 
 /**
  * Recursively scans the directory for files, respecting the IGNORE_DIRS protocol.
@@ -59,7 +59,7 @@ function extractMetadata(filePath, ext, fileName) {
             const content = fs.readFileSync(filePath, 'utf8');
             
             // Extract Version (Cloud Truth)
-            const versionMatch = content.match(/(V[0-9]{2,3}\.[0-9]{3}\.[0-9]{3})/);
+            const versionMatch = content.match(/(V[0-9]{2,3}\.[0-9]{3}\.[0-9]{3,4})/);
             if (versionMatch) metadata.cloudTruth = versionMatch[1];
             
             // Extract Survival Weight
@@ -94,7 +94,7 @@ function extractMetadata(filePath, ext, fileName) {
  * Orchestrates the Omni-Scan and writes the final fleet-manifest.json.
  */
 function buildManifest() {
-    console.log("[FORGE] Initiating [house-of-chiefs] Cloud Truth Omni-Scan (V01.015.015)...");
+    console.log("[FORGE] Initiating [house-of-chiefs] Cloud Truth Omni-Scan (V01.016.016)...");
     const allFiles = scanFiles(DIRECTORY_TO_SCAN);
     const manifest = [];
     
